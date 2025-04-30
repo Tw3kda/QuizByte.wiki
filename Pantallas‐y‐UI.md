@@ -19,9 +19,7 @@ Pantalla principal luego de iniciar sesión. Desde aquí se accede a los modos d
   - Agregar Fandoms
 
 **Diseño Figma:**  
-[🔗 Ver en Figma](https://figma.com/...) *(poné el link real)*  
-![Pantalla Home](../wiki-assets/home.png)
-
+[🔗 Ver en Figma](https://www.figma.com/design/DQhChY05HMTEDioNUwoIXU/Proyecto-Final-Movil?node-id=0-1&t=PY6a6MJFO8UXUOly-1)
 ---
 
 ## 👤 Perfil de Usuario
