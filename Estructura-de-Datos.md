@@ -17,6 +17,7 @@ Modelo de datos en Firestore:
 
 ## 🛋️ Lobbys
 
+```json
 {
   "lobbyID": "xyz789",
   "host": "user123",
@@ -27,6 +28,7 @@ Modelo de datos en Firestore:
 
 ## Notificaciones
 
+```json
 {
   "notificationID": "notif001",
   "userID": "abc123",
