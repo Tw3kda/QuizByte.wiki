@@ -14,3 +14,23 @@ Modelo de datos en Firestore:
   "fandoms": ["Star Wars", "Harry Potter"],
   "friends": ["userX", "userY"]
 }
+
+## 🛋️ Lobbys
+
+{
+  "lobbyID": "xyz789",
+  "host": "user123",
+  "players": ["user123", "user456"],
+  "status": "waiting", 
+  "fandom": "Marvel"
+}
+
+## Notificaciones
+
+{
+  "notificationID": "notif001",
+  "userID": "abc123",
+  "message": "Te uniste al lobby de Nico"
+}
+
+
