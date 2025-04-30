@@ -36,10 +36,6 @@ Pantalla donde el usuario puede ver su información personal y estadísticas del
   - Ranking actual
 - Sagas/Fandoms favoritos
 
-**Diseño Figma:**  
-[🔗 Ver en Figma](https://figma.com/...)  
-![Perfil](../wiki-assets/perfil.png)
-
 ---
 
 ## 📋 Dashboard
@@ -54,10 +50,6 @@ Menú lateral accesible desde cualquier pantalla. Permite navegar hacia configur
 - Agregar Amigos
 - Notificaciones
 - Cerrar sesión
-
-**Diseño Figma:**  
-[🔗 Ver en Figma](https://figma.com/...)  
-![Dashboard](../wiki-assets/dashboard.png)
 
 ---
 
