@@ -19,15 +19,15 @@
     "IDplayer1": "test",
     "IDplayer2": "jul"
   },
-  "start": true,
- 
+  "start": true
 }
 ```
 
 ## Users
-```
+
+```json
 {
- "email": "Video@gmail.com",
+  "email": "Video@gmail.com",
   "fandoms": {
     "Death Stranding": {
       "name": "Death Stranding",
@@ -55,11 +55,8 @@
     "name": "Video",
     "stats": [0, 0, 0]
   }
-
 }
-
 ```
-
 
 ## Notifications
 
